@@ -81,19 +81,24 @@ C {ipin.sym} 950 -690 0 0 {name=p15 lab=en_PA}
 C {title-2.sym} 0 0 0 0 {name=l41 author="Patrick Fath" page=1 pages=1 title="7GHz IR-UWB TX" rev=1.0 lock=false}
 C {lab_wire.sym} 1330 -1190 0 0 {name=p11 sig_type=std_logic lab=rf_n}
 C {lab_wire.sym} 1720 -1190 0 0 {name=p17 sig_type=std_logic lab=rf_p}
-C {sg13_lv_nmos.sym} 1270 -930 0 0 {name=M2
+C {sg13g2_pr/sg13_hv_rf_nmos.sym} 1270 -930 0 0 {name=M1
 l=0.45u
-w=100u
+w=100.0u
 ng=10
 m=3
-model=sg13_lv_nmos
+rfmode=1
+model=sg13_hv_nmos
+lvs_model=rfnmoshv
 spiceprefix=X
 }
-C {sg13_lv_nmos.sym} 1840 -930 0 1 {name=M1
+C {sg13g2_pr/sg13_hv_rf_nmos.sym} 1840 -930 0 1 {name=M2
 l=0.45u
-w=100u
+w=100.0u
 ng=10
 m=3
-model=sg13_lv_nmos
+rfmode=1
+model=sg13_hv_nmos
+lvs_model=rfnmoshv
 spiceprefix=X
 }
+C {lab_wire.sym} 1350 -710 0 0 {name=p4 sig_type=std_logic lab=en_G[3..0]}

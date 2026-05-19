@@ -8,19 +8,19 @@ E {}
 T {Nominal:
 en_testmode=0
 ctrlF=01010
-ctrlBW=00101
+ctrlBW=00111
 ctrlI=00101
 ctrlBST=11111
-ctrlBST_DEL=001
+ctrlBST_DEL=100
 ctrlG=0101
 ctrlM=011
 en_testmode=0
 
 Specs:
-f_RF=7.06GHz
-DC Power=34.2mW (while sending of 2.6ns pulse)
-RF Power=4 dBm (@50 Ohm load)
-S11 = *dB (single-ended; looking into PA; with bondwire and matching series capacitor)} 1440 -710 0 0 0.4 0.4 {}
+f_RF=7.0GHz
+DC Power=29.4mW (while sending of 2.6ns pulse)
+RF Power=-4 dBm (@50 Ohm load)
+S11 = -16dB (single-ended; looking into PA; with bondwire and matching series capacitor)} 1440 -710 0 0 0.4 0.4 {}
 T {-) Supply voltage limited to ~1.5V due to digital parts (nmos_lv used!), but output voltage swing could be higher due to nmos_hv.
 -) Balun designed as tradeof with min. L (due to min. C of capbank), max. Q and reasonable area and resonance frequency} 170 -260 0 0 0.4 0.4 {}
 T {Power ~3.5mW} 660 -510 0 0 0.4 0.4 {}
