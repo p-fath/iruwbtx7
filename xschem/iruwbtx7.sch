@@ -14,7 +14,6 @@ ctrlBST=11111
 ctrlBST_DEL=100
 ctrlG=0101
 ctrlM=011
-en_testmode=0
 
 Specs:
 f_RF=7.0GHz
